@@ -17,7 +17,7 @@ orm = ["zino-orm", "zino-orm/openapi"]
 [dependencies]
 actix-cors = "0.7.2"
 actix-files = "0.7.5"
-actix-http = "3.22.0"
+actix-http = "3.22.3"
 futures = { workspace = true }
 tracing = { workspace = true }
 zino-core = { workspace = true, features = ["runtime-tokio"] }

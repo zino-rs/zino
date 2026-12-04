@@ -74,7 +74,7 @@ zino-core = { workspace = true, features = ["http-client"] }
 zino-storage = { workspace = true, features = ["http-client"] }
 
 [dependencies.cookie]
-version = "0.18.2"
+version = "0.18.3"
 optional = true
 
 [dependencies.http02]

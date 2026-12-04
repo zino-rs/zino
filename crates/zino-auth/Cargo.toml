@@ -43,7 +43,7 @@ tracing = { workspace = true }
 zino-core = { workspace = true }
 
 [dependencies.cookie]
-version = "0.18.2"
+version = "0.18.3"
 optional = true
 
 [dependencies.rauthy-client]
