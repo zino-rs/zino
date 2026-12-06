@@ -22,7 +22,7 @@ rust-version = "1.95"
 license = "MIT"
 
 [workspace.dependencies]
-ahash = "0.8.15"
+ahash = "0.8.16"
 apache-avro = "0.23.0"
 bytes = "1.12.2"
 cfg-if = "1.0.5"

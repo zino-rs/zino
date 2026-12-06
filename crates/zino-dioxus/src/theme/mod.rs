@@ -46,3 +46,14 @@ impl fmt::Display for Theme {
         self.as_str().fmt(f)
     }
 }
+
+impl From<&'static str> for Theme {
+    #[inline]
+    fn from(theme: &'static str) -> Self {
+        match theme {
+            "light" | "Light" => Light,
+            "dark" | "Dark" => Dark,
+            _ => Custom(theme),
+        }
+    }
+}
