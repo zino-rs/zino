@@ -25,12 +25,12 @@ rustdoc-args = ["--cfg", "docsrs"]
 cookie = ["dep:cookie"]
 crypto-sm = ["dep:sm3", "zino-core/crypto-sm"]
 jwt = ["dep:jwt-simple"]
-oidc = ["dep:rauthy-client"]
 opa = ["regorus"]
 sqids = ["dep:sqids"]
 
 [dependencies]
 cfg-if = { workspace = true }
+cookie = { workspace = true, optional = true }
 hmac = { workspace = true }
 http = { workspace = true }
 jwt-simple = { workspace = true, optional = true }
@@ -41,14 +41,6 @@ sm3 = { workspace = true, optional = true }
 toml = { workspace = true }
 tracing = { workspace = true }
 zino-core = { workspace = true }
-
-[dependencies.cookie]
-version = "0.18.3"
-optional = true
-
-[dependencies.rauthy-client]
-version = "0.15.1"
-optional = true
 
 [dependencies.regorus]
 version = "0.15.0"

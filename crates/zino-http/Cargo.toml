@@ -49,6 +49,7 @@ zmij = "1.0.23"
 bytes = { workspace = true }
 cfg-if = { workspace = true }
 convert_case = { workspace = true, optional = true }
+cookie = { workspace = true, optional = true }
 etag = { workspace = true }
 fluent = { workspace = true, optional = true }
 futures = { workspace = true }
@@ -72,10 +73,6 @@ zino-auth = { workspace = true, optional = true }
 zino-channel = { workspace = true }
 zino-core = { workspace = true, features = ["http-client"] }
 zino-storage = { workspace = true, features = ["http-client"] }
-
-[dependencies.cookie]
-version = "0.18.3"
-optional = true
 
 [dependencies.http02]
 package = "http"
