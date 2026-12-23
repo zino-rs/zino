@@ -13,10 +13,10 @@ rust-version = "1.95"
 publish = false
 
 [workspace.dependencies]
-tracing = "0.1.44"
+tracing = "0.1.45"
 
 [workspace.dependencies.serde]
-version = "1.0.229"
+version = "1.0.230"
 features = ["derive"]
 
 [workspace.dependencies.zino]
